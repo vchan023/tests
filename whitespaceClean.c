@@ -8,17 +8,22 @@ int main() {
 
   while ((currentChar = getchar()) != EOF) {
     if (currentChar == ' ') {
-      putchar(currentChar);
-      isBlank = 1;
       blankCount += 1;
+      if (!isBlank) {
+        isBlank = 1;
+        spaceCount += 1;
+        putchar(currentChar);
+      }
     } else {
-      putchar(currentChar);
       isBlank = 0;
+      putchar(currentChar);
     }
+
     charCount += 1;
   }
 
-  printf("Chars: %d, blanks: %d\n", charCount, blankCount);
+  printf("\nChars: %d, blanks: %d, space: %d\n", charCount, blankCount,
+         spaceCount);
 
   return 0;
 }

@@ -71,9 +71,26 @@ Normal stuff i know, how to:
     ```
 
 ### 1.5
-- input out put getChar putCHar
+- input output
+- getchar and putchar
+  - Example:
+    ```c
+    int c;
+    while ((c = getchar()) != EOF) {
+        putchar(c);
+    }
+    ```
 - EOF
 
+### 1.6 
+- arrays
+  - Example:
+    ```c
+    int arr[5] = {1, 2, 3, 4, 5};
+    for (int i = 0; i < 5; i++) {
+        printf("%d\n", arr[i]);
+    }
+    ```
 
 ### Programs
 - ctoF (Ch1.1 - 1.4)
@@ -85,3 +102,30 @@ Normal stuff i know, how to:
 - eCounter (Ch1.5)
   - To compile: ```gcc eCounter.c -o ./prog/eCounter```
   - To run: ```./prog/eCounter```
+- whitespaceClean (Ch1.5)
+  - To compile: ```gcc whitespaceClean.c -o ./prog/whitespaceClean```
+  - To run: ```./prog/whitespaceClean```
+  - To create test input: ```printf 'cat    needs   a  nap\n' > input.txt```
+  - To run with test input: ```./prog/whitespaceClean < input.txt```
+- escapeReplace (Ch1.5)
+  - To compile: ```gcc escapeReplace.c -o ./prog/escapeReplace```
+  - To run: ```./prog/escapeReplace```
+  - To create test input: ```printf 'cat\t says oops\b!\\meow\n' > input.txt```
+  - This inserts a real tab and backspace, plus a backslash. Each test command overwrites `input.txt`.
+  - To run with test input: ```./prog/escapeReplace < input.txt```
+- ndigits (Ch1.6 arrays)
+  - To compile: ```gcc ndigits.c -o ./prog/ndigits```
+  - To run: ```./prog/ndigits```
+- wordLength (Ch1.6)
+  - To compile: ```gcc wordLength.c -o ./prog/wordLength```
+  - To run: ```./prog/wordLength```
+  - To create test input: ```printf 'hi a\nabcdef ghijklmn\nxyz\n' > input.txt```
+  - To run with test input: ```./prog/wordLength < input.txt```
+
+## One off programs
+  - initialization.c
+    - To compile: ```gcc initialization.c -o ./prog/initialization```
+    - To run: ```./prog/initialization```
+  - millionthTest.c
+    - To compile: ```gcc millionthTest.c -o ./prog/millionthTest```
+    - To run: ```./prog/millionthTest```

@@ -1,0 +1,38 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug active C file with input.txt",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/prog/${fileBasenameNoExtension}",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "stopAtEntry": true,
+            "externalConsole": false,
+            "MIMode": "lldb",
+            "setupCommands": [
+                {
+                    "text": "-interpreter-exec console \"settings set target.input-path '${workspaceFolder}/input.txt'\"",
+                    "description": "Read standard input from input.txt",
+                    "ignoreFailures": false
+                }
+            ],
+            "preLaunchTask": "C/C++: gcc build active file"
+        },
+        {
+            "name": "Debug active C file (LLDB)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/prog/${fileBasenameNoExtension}",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "stopAtEntry": false,
+            "externalConsole": true,
+            "MIMode": "lldb",
+            "preLaunchTask": "C/C++: gcc build active file"
+            
+        }
+
+    ]
+}
